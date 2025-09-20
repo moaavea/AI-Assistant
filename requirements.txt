@@ -1,0 +1,6 @@
+google-generativeai>=0.3.0
+wikipedia>=1.4.0
+pandas>=2.0.0
+streamlit
+faiss-cpu
+sentence-transformers
